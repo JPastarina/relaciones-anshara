@@ -58,7 +58,20 @@ const PEOPLE = [
     ],
     hand: "No hacer bromas de tu madre"
   },
-  { img: "", name: "", alias: "", age: "", bond: "", status: "", place: "", notes: [], hand: "" }, // 4
+  { // 4
+    img: "https://i.gyazo.com/3d1232d335176039a0f0557b9c0dd45d.png",
+    name: "Rogan Drake",
+    alias: "",
+    age: "30",
+    bond: "Amigo",
+    status: "Vivo",
+    place: "Tumi",
+    notes: [
+      "Es extremadamente fuerte y puede crear explosiones.",
+      "Nuestros ideales parecen ser similares."
+    ],
+    hand: "Compañero para tomar alcohol"
+  },
   { img: "", name: "", alias: "", age: "", bond: "", status: "", place: "", notes: [], hand: "" }, // 5
   { img: "", name: "", alias: "", age: "", bond: "", status: "", place: "", notes: [], hand: "" }, // 6
   { img: "", name: "", alias: "", age: "", bond: "", status: "", place: "", notes: [], hand: "" }, // 7
